@@ -15,6 +15,7 @@ CPU (low level):
 
 CPU:
  - Read registers
+ - Reset
  - Step
  - Add/remove breakpoint
  - Continue
