@@ -5,6 +5,8 @@ List of commands:
 General:
  - Ack
 
+Enter programming mode on controller.
+
 Memory:
  - Read memory
  - Write memory
